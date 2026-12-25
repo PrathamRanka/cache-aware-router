@@ -2,7 +2,6 @@
 
 A small PyTorch demo of KV-cache-aware routing for LLM serving.
 
-![cache-aware routing](docs/diagram.png)
 
 ## Run it
 
